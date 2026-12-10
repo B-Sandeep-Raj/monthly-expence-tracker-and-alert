@@ -75,14 +75,6 @@ Read: **[ARCHITECTURE.md](ARCHITECTURE.md)**
 - API specifications
 - Scalability considerations
 
-### 🌐 **Ready to Deploy?**
-Follow: **[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)**
-- Local development setup
-- MongoDB Atlas configuration
-- Deploy to Render (backend)
-- Deploy to Vercel (frontend)
-- Docker setup
-- Performance optimization
 
 ### 🎓 **Preparing for Viva/Interview?**
 Study: **[VIVA_GUIDE.md](VIVA_GUIDE.md)**
