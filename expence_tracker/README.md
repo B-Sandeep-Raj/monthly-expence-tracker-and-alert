@@ -19,7 +19,6 @@ Financial Warner is a comprehensive expense tracking application that combines m
 - 💰 **Budget Monitoring**: Real-time alerts (SAFE/WARNING/CRITICAL)
 - 📊 **Beautiful Charts**: Interactive visualizations with Recharts
 - 📄 **Professional Reports**: CSV export with formatting
-- 🚀 **Production Ready**: Full deployment guides included
 - 📱 **Responsive Design**: Works on all devices
 
 ---
@@ -171,7 +170,6 @@ expence_tracker/
 └── Documentation/
     ├── PROJECT_README.md             # Complete guide
     ├── ARCHITECTURE.md               # System design
-    ├── DEPLOYMENT_GUIDE.md           # How to deploy
     ├── VIVA_GUIDE.md                 # Interview prep
     └── COMPLETION_SUMMARY.md         # What's built
 ```
@@ -241,32 +239,6 @@ GET    /api/analytics/dashboard         Dashboard data
 
 [Full API Documentation →](PROJECT_README.md#-api-documentation)
 
----
-
-## 🚀 Deployment
-
-### Local Development
-```bash
-cd backend && npm run dev  # Terminal 1
-cd frontend && npm start   # Terminal 2
-```
-
-### Production (Cloud)
-
-**Backend** (Render):
-1. Connect GitHub repo
-2. Set environment variables
-3. Deploy
-
-**Frontend** (Vercel):
-1. Connect GitHub repo
-2. Set API URL
-3. Deploy
-
-[Detailed Deployment Guide →](DEPLOYMENT_GUIDE.md)
-
----
-
 ## 🔐 Security Features
 
 - ✅ Input validation
@@ -301,7 +273,6 @@ This project demonstrates:
 - ✅ Database optimization
 - ✅ Modern React patterns
 - ✅ Error handling
-- ✅ Deployment strategies
 - ✅ System architecture
 - ✅ Code organization
 
@@ -317,8 +288,7 @@ A: Yes, use MongoDB Atlas (free M0 tier). Update `.env` with connection string.
 **Q: Does voice work in all browsers?**  
 A: Chrome, Firefox, Safari, Edge all support it. Mobile browsers vary.
 
-**Q: How do I deploy this?**  
-A: See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for step-by-step instructions.
+
 
 **Q: Can I add authentication?**  
 A: Yes! See [VIVA_GUIDE.md](VIVA_GUIDE.md#q13-handling-concurrent-updates) for implementation guidance.
@@ -346,7 +316,6 @@ Want to improve this project?
 
 - **Issues**: Create GitHub issue
 - **Questions**: Check [PROJECT_README.md](PROJECT_README.md#-troubleshooting)
-- **Deployment Help**: See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
 - **Interview Prep**: Read [VIVA_GUIDE.md](VIVA_GUIDE.md)
 
 ---
@@ -429,13 +398,6 @@ cd frontend && npm start
 
 ---
 
-<div align="center">
-
-**[Installation Guide](PROJECT_README.md) • [Architecture](ARCHITECTURE.md) • [Deployment](DEPLOYMENT_GUIDE.md) • [Interview Q&A](VIVA_GUIDE.md)**
-
-⭐ If this helps you, please give it a star! ⭐
-
-</div>
 
 
 Financial Warner is an intelligent expense tracking system that combines **voice recognition**, **budget monitoring**, and **financial analytics** to help you manage your personal finances effectively. Unlike traditional expense apps that just show numbers, Financial Warner actively warns you about your spending and helps you maintain control of your budget.
